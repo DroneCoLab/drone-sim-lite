@@ -1,0 +1,7 @@
+.env
+docker-compose.override.yml
+.venv/
+__pycache__/
+cv/data/*
+!cv/data/.gitkeep
+cv/yolo26n.pt
